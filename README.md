@@ -1,3 +1,5 @@
-# Portfólio de Michele Santos
+# Michele Santos · Portfolio
 
-Código do meu site de portfólio. Abra o `index.html`.
+Source code of my portfolio website: experience, skills and the [Azurion](https://github.com/michelesantusss-blip/azurion) case study.
+
+A single, responsive `index.html` page.
